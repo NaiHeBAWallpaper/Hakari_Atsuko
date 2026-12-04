@@ -1,3 +1,5 @@
+![Hakari Atsuko wallpaper preview](assets/loading.jpg)
+
 # Hakari Atsuko
 
 A Blue Archive web wallpaper for Wallpaper Engine.
